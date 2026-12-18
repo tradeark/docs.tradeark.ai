@@ -1498,6 +1498,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#start-in-simple-mode-development-build" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Start in simple mode (development build)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#find-the-firewall-controls-in-studio" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2865,6 +2876,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#start-in-simple-mode-development-build" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Start in simple mode (development build)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#find-the-firewall-controls-in-studio" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3058,6 +3080,15 @@
 
 <h1 id="ai-risk-firewall">AI Risk Firewall<a class="headerlink" href="#ai-risk-firewall" title="Permanent link">&para;</a></h1>
 <p>TradeArk includes a local AI risk firewall for OpenClaw, Codex, Claude Code, and similar local agent workflows. Its purpose is simple: let AI use the local trading surface without giving the AI unrestricted raw exchange credentials.</p>
+<h2 id="start-in-simple-mode-development-build">Start in simple mode (development build)<a class="headerlink" href="#start-in-simple-mode-development-build" title="Permanent link">&para;</a></h2>
+<p>New users start in simple mode. Use the mode switch at the top right to open the full editor. Your browser remembers your choice. If your installed version still opens the original editor, skip to the next section.</p>
+<ol>
+<li>Start quick setup. Choose AI permissions, account monitoring, or both.</li>
+<li>Select an assistant and the accounts to protect. Try a demo account first. Live accounts require an additional confirmation at the last step.</li>
+<li>AI permissions start as read-only. Before allowing trades, review the per-order and daily limits, leverage, and frequency. Account monitoring starts with alerts only. Configure a notification channel for external alerts. Optional duplicate and stale-data checks also apply to manual, bot, and copy orders submitted through TradeArk for that account.</li>
+<li>Preview the examples. The preview sends no orders. Confirm to add the rules. Use the full editor to change an existing monitor or resolve conflicting modes.</li>
+</ol>
+<p>After saving, follow the connection instructions for the new client. The self-check can simulate a blocked request. To verify the assistant is actually using the client, send a read-only query under that identity and check the client name and time in the activity log. Requests made directly at the exchange bypass TradeArk.</p>
 <h2 id="find-the-firewall-controls-in-studio">Find the firewall controls in Studio<a class="headerlink" href="#find-the-firewall-controls-in-studio" title="Permanent link">&para;</a></h2>
 <p>Select <strong>AI Firewall</strong> at the top. Use the left navigation on wide screens or swipe across the tabs on smaller screens. Select a client or monitor to see its policy in the center and activity on the right. Scroll down on mobile.</p>
 <table>
