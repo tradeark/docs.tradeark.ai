@@ -57,7 +57,7 @@ In other words, this step is closer to â€œuse AI output to fill the form fasterâ
 
 ## A safer order of use
 
-1. Confirm that the exchange, market type, symbol, and timeframe on the left side are already correct.
+1. Confirm that the exchange, market type, symbol, and timeframe are correct.
 2. Run one model you trust first, and see whether the direction and summary make sense.
 3. Then decide whether to click `Analyze with All Models` for cross-checking.
 4. Only if the result broadly matches your own chart reading should you proceed to the quick-order or auto-trade flow.

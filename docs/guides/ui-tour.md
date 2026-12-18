@@ -1,35 +1,33 @@
-﻿# UI Overview
+﻿# Studio workspace
 
-This page only does one thing: it helps you build a mental map of the TradeArk UI before you jump into the feature-specific pages.
+Select **Trade Panel** at the top. Choose a region in this diagram to open its guide.
 
-![TradeArk main UI overview](../assets/ui/en/overview-btc-1h.png)
+<div class="workspace-map" markdown="1">
 
-!!! tip "Understand the map before you operate"
-    On your first use, do not rush into order placement. Match this overview against your own screen first, then learn each area step by step.
+- [Navigation · Trade Panel / AI Firewall](top-bar.md)
+- [Markets · Exchange, Spot or Swap, symbol search](market-sidebar.md)
+- [Chart and timeframes](chart-workspace.md)
+- [Place Order / Chat](order-panel.md)
+- [Positions](positions-tab.md) · [Open orders](open-orders-tab.md) · [Assets](assets-tab.md)
+
+</div>
+
+Drag the lower or right divider to resize panels. On narrow screens, scroll down to order entry and swipe across the strip for more symbols.
 
 ## Switch interface themes
 
 Open **Settings → Interface theme** in the top right. The same choices are available during first-time setup and on the sign-in screen.
 
 - **Classic** uses the original trading workspace.
-- **Studio** puts markets in a horizontal strip above the trading workspace and gives the firewall a sidebar on wide screens.
+- **Studio** (new default) puts markets in a horizontal strip above the trading workspace and gives the firewall a sidebar on wide screens.
 - **Pro terminal** puts the chart to the left, with markets and order entry on the right and more compact forms and tables.
 
 Selecting a theme reloads the current page. The browser remembers your choice. Save other settings before switching.
 
-The screenshot shows the Classic layout with four regions:
-
-1. Top status and entry bar
-2. Left market and symbol sidebar
-3. Center chart and AI analysis area
-4. Bottom data tabs and the right order panel
-
-## Read by function, not all at once
-
-This chapter no longer puts every feature onto a single page. The directory is already split into “one area per page”, so you can jump directly to what you need:
+## Feature guides
 
 - [Top Status Bar](top-bar.md)
-- [Markets and Symbols Sidebar](market-sidebar.md)
+- [Markets and Symbols](market-sidebar.md)
 - [Chart and Timeframe Tools](chart-workspace.md)
 - [Bottom-Right AI Analysis](ai-chart-analysis.md)
 - [AI Quick Order Modal](ai-quick-order.md)
@@ -44,17 +42,3 @@ This chapter no longer puts every feature onto a single page. The directory is a
 - [Right Order Panel](order-panel.md)
 - [Account Center](account-center.md)
 - [AI Model Center](ai-model-center.md)
-
-## Recommended sequence when you enter the UI for the first time
-
-1. Check the online status and account count in the top-right area.
-2. Use the left side to choose the correct exchange, market type, and symbol.
-3. In the center area, confirm that the timeframe, chart, and price are updating normally.
-4. Open the account window and verify which testnet account you want to use.
-5. Complete one minimal order from the right-side panel.
-6. Return to the bottom tabs to verify positions, orders, history, and assets.
-
-!!! warning "The easiest mistakes are about context, not buttons"
-    Most operating mistakes are not caused by clicking the wrong button. They happen because `spot / swap`, symbol, account, and side were not confirmed first.
-
-Next, continue with [Top Status Bar](top-bar.md) and [Right Order Panel](order-panel.md).

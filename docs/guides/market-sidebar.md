@@ -1,8 +1,8 @@
-# Markets and Symbols Sidebar
+# Markets and symbols
 
-The left sidebar decides which market and which symbol you are actually looking at. Many “why can't I read positions?” or “why is the order result wrong?” issues start here.
+In Studio, the market strip runs across the top of **Trade Panel**. Select the exchange and market type at the left end, then search or scroll horizontally through the symbols. Confirm the selected symbol and timeframe above the chart.
 
-![Markets and symbols sidebar](../assets/ui/en/market-sidebar.png)
+Classic places markets on the left. Pro terminal places them between the chart and order entry. See [Studio workspace](ui-tour.md) for the layout.
 
 ## What this area contains
 
@@ -31,6 +31,6 @@ The left sidebar decides which market and which symbol you are actually looking 
 - Searching a symbol and clicking the wrong one when several similar tickers appear.
 
 !!! warning "Always look back here before placing an order"
-    Even if the side, leverage, and TP / SL in the right panel are all correct, the final result can be completely different from what you intended if the market type in the left sidebar is wrong.
+    Even if the side, leverage, and TP / SL in the right panel are all correct, the final result can be completely different from what you intended if the market type in the market strip is wrong.
 
 Next, continue with [Chart and Timeframe Tools](chart-workspace.md) or [Right Order Panel](order-panel.md).

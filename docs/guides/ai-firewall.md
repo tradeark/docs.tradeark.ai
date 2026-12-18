@@ -2,7 +2,21 @@
 
 TradeArk includes a local AI risk firewall for OpenClaw, Codex, Claude Code, and similar local agent workflows. Its purpose is simple: let AI use the local trading surface without giving the AI unrestricted raw exchange credentials.
 
-![TradeArk AI risk control page](../assets/ui/en/ai-firewall-overview.png)
+## Find the firewall controls in Studio
+
+Select **AI Firewall** at the top. Use the left navigation on wide screens or swipe across the tabs on smaller screens. Select a client or monitor to see its policy in the center and activity on the right. Scroll down on mobile.
+
+| Tab | Task |
+| --- | --- |
+| Overview | Check active clients, call frequency and recent blocks |
+| AI Call Guard | Select **+** to add a client and limit its accounts and actions |
+| Real-time Guard | Select **+** to choose an account and polling interval |
+| Response Actions | Review which actions a rule can trigger |
+| Audit Log | Inspect requests by client |
+| Blocks & Response | Review blocked requests and follow-up actions |
+
+!!! warning "Check the active mode"
+    **Observe (log only)** does not block requests. To enable blocking, verify the rules and account scope, enable the firewall, select **Enforce (block)** and click **Save firewall settings**. Verify on a demo account first.
 
 ## What the firewall is protecting
 

@@ -18,7 +18,7 @@ The right order panel is the area in the entire UI where you need to operate mos
 
 ## Recommended first-time order of use
 
-1. First confirm that the exchange, market type, and symbol on the left side are already correct.
+1. First confirm that the exchange, market type, and symbol are correct.
 2. Select a testnet account here.
 3. Choose whether you are `opening` or `closing`.
 4. Choose the direction.

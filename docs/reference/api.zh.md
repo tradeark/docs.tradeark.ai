@@ -1,6 +1,66 @@
 ﻿# API 接口参考
 
-这里是 TradeArk 本地 HTTP 和 WebSocket 接口的详细参考页。左侧导航已经按接口名拆开，方便你直接跳到目标端点。
+先通过 [GET /health](api/health.md) 检查本地服务，再读取[行情](api/market-ticker.md)。下方可按方法或路径查找接口。
+
+## 接口地图
+
+<div class="api-directory" markdown="1">
+
+### 服务与健康
+
+- [GET /health](api/health.md)
+
+### 私有读接口
+
+- [GET /positions](api/positions.md)
+- [GET /balances](api/balances.md)
+- [GET /orders-history](api/orders-history.md)
+- [GET /positions-history](api/positions-history.md)
+- [GET /open-orders](api/open-orders.md)
+- [GET /open-tpsl-orders](api/open-tpsl-orders.md)
+
+### 交易写接口
+
+- [POST /place-order](api/place-order.md)
+- [POST /cancel-order](api/cancel-order.md)
+- [POST /cancel-open-orders](api/cancel-open-orders.md)
+- [POST /close-all](api/close-all.md)
+- [POST /set-leverage](api/set-leverage.md)
+- [POST /set-margin-mode](api/set-margin-mode.md)
+- [POST /set-tpsl](api/set-tpsl.md)
+- [POST /cancel-tpsl](api/cancel-tpsl.md)
+
+### 账户与本地设置
+
+- [GET/POST /accounts](api/accounts.md)
+- [PUT/DELETE /accounts/:id](api/account-by-id.md)
+- [POST /accounts/test](api/account-test.md)
+- [GET /accounts/:id/test](api/account-by-id-test.md)
+- [GET/POST /settings/ai](api/settings-ai.md)
+- [GET/POST /settings/bots](api/settings-bots.md)
+
+### 市场数据与 AI
+
+- [GET /market/symbols](api/market-symbols.md)
+- [GET /market/ticker](api/market-ticker.md)
+- [GET /market/tickers](api/market-tickers.md)
+- [GET /market/klines](api/market-klines.md)
+- [WS /ws/klines](api/ws-klines.md)
+- [POST /ai/proxy](api/ai-proxy.md)
+
+</div>
+
+## 工作室与 API
+
+| 界面操作 | 接口 |
+| --- | --- |
+| 在行情栏查找交易对 | [GET /market/symbols](api/market-symbols.md) |
+| 切换图表周期 | [历史 K 线](api/market-klines.md) · [实时更新](api/ws-klines.md) |
+| 查看账户和资产 | [账户列表](api/accounts.md) · [余额](api/balances.md) |
+| 核对合约持仓和挂单 | [持仓](api/positions.md) · [普通挂单](api/open-orders.md) · [止盈止损](api/open-tpsl-orders.md) |
+
+!!! note "接入 AI 客户端"
+    在 [AI 防火墙](../guides/ai-firewall.md) 的 **AI 调用防护** 中核对账户范围和允许的操作。右侧下单面板的勾选只用于界面操作，API 请求需要单独指定目标账户。
 
 ## 基本地址
 
@@ -21,7 +81,7 @@ ws://127.0.0.1:38182/ws/klines
 私有读接口和交易写接口支持两种凭据风格：
 
 1. 推荐：传 `account_id`，复用本地 UI 中已经保存的账户。
-2. 兜底：直接传 `api_key`、`secret_key`、`passphrase`。
+2. 直接传递凭据时，请使用支持 JSON 请求体的接口。避免把密钥放在 URL 中，浏览器历史或代理日志可能记录这些信息。
 
 当前契约有一个容易忽略的点：
 
@@ -68,50 +128,6 @@ ws://127.0.0.1:38182/ws/klines
   "error": "可读错误信息"
 }
 ```
-
-## 接口地图
-
-### 服务与健康
-
-- [GET /health](api/health.md)
-
-### 私有读接口
-
-- [GET /positions](api/positions.md)
-- [GET /balances](api/balances.md)
-- [GET /orders-history](api/orders-history.md)
-- [GET /positions-history](api/positions-history.md)
-- [GET /open-orders](api/open-orders.md)
-- [GET /open-tpsl-orders](api/open-tpsl-orders.md)
-
-### 交易写接口
-
-- [POST /place-order](api/place-order.md)
-- [POST /cancel-order](api/cancel-order.md)
-- [POST /cancel-open-orders](api/cancel-open-orders.md)
-- [POST /close-all](api/close-all.md)
-- [POST /set-leverage](api/set-leverage.md)
-- [POST /set-margin-mode](api/set-margin-mode.md)
-- [POST /set-tpsl](api/set-tpsl.md)
-- [POST /cancel-tpsl](api/cancel-tpsl.md)
-
-### 账户与本地设置
-
-- [/accounts](api/accounts.md)
-- [/accounts/:id](api/account-by-id.md)
-- [/accounts/test](api/account-test.md)
-- [/accounts/:id/test](api/account-by-id-test.md)
-- [/settings/ai](api/settings-ai.md)
-- [/settings/bots](api/settings-bots.md)
-
-### 市场数据与 AI
-
-- [GET /market/symbols](api/market-symbols.md)
-- [GET /market/ticker](api/market-ticker.md)
-- [GET /market/tickers](api/market-tickers.md)
-- [GET /market/klines](api/market-klines.md)
-- [WS /ws/klines](api/ws-klines.md)
-- [POST /ai/proxy](api/ai-proxy.md)
 
 ## 推荐接入顺序
 

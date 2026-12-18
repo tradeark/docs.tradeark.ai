@@ -2,7 +2,7 @@
 
 The top status bar answers two questions: what you are currently looking at, and whether the local executor is currently reachable.
 
-![Top status bar](../assets/ui/en/topbar.png)
+Switch between **Trade Panel** and **AI Firewall**. Use **Settings → Interface theme** to change layouts. Narrow windows hide some quote details. Scroll horizontally for more toolbar controls.
 
 ## What this bar contains
 
@@ -27,8 +27,8 @@ The top status bar answers two questions: what you are currently looking at, and
 
 ## Easy misunderstandings
 
-- The top bar does not switch `spot / swap` for you. That happens in the left sidebar.
+- The top bar does not switch `spot / swap` for you. That happens in the market strip.
 - The symbol shown in the top bar is only the current page context. It does not mean the right panel has already selected the correct account.
 - The online status in the top-right corner only means the local executor is reachable. It does not mean the exchange is guaranteed to accept orders.
 
-Next, continue with [Markets and Symbols Sidebar](market-sidebar.md) or [Account Center](account-center.md).
+Next, continue with [Markets and Symbols](market-sidebar.md) or [Account Center](account-center.md).

@@ -1,6 +1,66 @@
-﻿# API Reference
+﻿# API reference
 
-This section is the detailed reference for the local HTTP and WebSocket interfaces exposed by TradeArk. The pages in the left navigation are organized by endpoint name so you can jump straight to the interface you need.
+Start with [GET /health](api/health.md), then read a [market snapshot](api/market-ticker.md). Browse endpoints by method or path below.
+
+## Endpoint map
+
+<div class="api-directory" markdown="1">
+
+### Service and health
+
+- [GET /health](api/health.md)
+
+### Private read APIs
+
+- [GET /positions](api/positions.md)
+- [GET /balances](api/balances.md)
+- [GET /orders-history](api/orders-history.md)
+- [GET /positions-history](api/positions-history.md)
+- [GET /open-orders](api/open-orders.md)
+- [GET /open-tpsl-orders](api/open-tpsl-orders.md)
+
+### Trading write APIs
+
+- [POST /place-order](api/place-order.md)
+- [POST /cancel-order](api/cancel-order.md)
+- [POST /cancel-open-orders](api/cancel-open-orders.md)
+- [POST /close-all](api/close-all.md)
+- [POST /set-leverage](api/set-leverage.md)
+- [POST /set-margin-mode](api/set-margin-mode.md)
+- [POST /set-tpsl](api/set-tpsl.md)
+- [POST /cancel-tpsl](api/cancel-tpsl.md)
+
+### Accounts and local settings
+
+- [GET/POST /accounts](api/accounts.md)
+- [PUT/DELETE /accounts/:id](api/account-by-id.md)
+- [POST /accounts/test](api/account-test.md)
+- [GET /accounts/:id/test](api/account-by-id-test.md)
+- [GET/POST /settings/ai](api/settings-ai.md)
+- [GET/POST /settings/bots](api/settings-bots.md)
+
+### Market data and AI
+
+- [GET /market/symbols](api/market-symbols.md)
+- [GET /market/ticker](api/market-ticker.md)
+- [GET /market/tickers](api/market-tickers.md)
+- [GET /market/klines](api/market-klines.md)
+- [WS /ws/klines](api/ws-klines.md)
+- [POST /ai/proxy](api/ai-proxy.md)
+
+</div>
+
+## Studio and the API
+
+| In Studio | Endpoint |
+| --- | --- |
+| Find a symbol | [GET /market/symbols](api/market-symbols.md) |
+| Change the chart timeframe | [Historical candles](api/market-klines.md) · [Live updates](api/ws-klines.md) |
+| Check accounts and assets | [Accounts](api/accounts.md) · [Balances](api/balances.md) |
+| Review positions and orders | [Positions](api/positions.md) · [Regular orders](api/open-orders.md) · [TP/SL](api/open-tpsl-orders.md) |
+
+!!! note "Connecting an AI client"
+    Check account scope and permissions under [AI Firewall](../guides/ai-firewall.md) → **AI Call Guard**. API requests must identify the target account independently of the checkboxes in the order panel.
 
 ## Base address
 
@@ -21,7 +81,7 @@ ws://127.0.0.1:38182/ws/klines
 Private read endpoints and trading write endpoints support two credential styles:
 
 1. Preferred: send `account_id` for an account that is already saved in the local UI.
-2. Fallback: send `api_key`, `secret_key`, and `passphrase` directly in the query string or JSON body.
+2. For direct credentials, use an endpoint that accepts a JSON body. Keep keys out of URLs to avoid exposing them in browser history or proxy logs.
 
 Important contract detail:
 
@@ -68,50 +128,6 @@ Typical wrapped failure:
   "error": "human-readable error message"
 }
 ```
-
-## Endpoint map
-
-### Service and health
-
-- [GET /health](api/health.md)
-
-### Private read APIs
-
-- [GET /positions](api/positions.md)
-- [GET /balances](api/balances.md)
-- [GET /orders-history](api/orders-history.md)
-- [GET /positions-history](api/positions-history.md)
-- [GET /open-orders](api/open-orders.md)
-- [GET /open-tpsl-orders](api/open-tpsl-orders.md)
-
-### Trading write APIs
-
-- [POST /place-order](api/place-order.md)
-- [POST /cancel-order](api/cancel-order.md)
-- [POST /cancel-open-orders](api/cancel-open-orders.md)
-- [POST /close-all](api/close-all.md)
-- [POST /set-leverage](api/set-leverage.md)
-- [POST /set-margin-mode](api/set-margin-mode.md)
-- [POST /set-tpsl](api/set-tpsl.md)
-- [POST /cancel-tpsl](api/cancel-tpsl.md)
-
-### Accounts and local settings
-
-- [/accounts](api/accounts.md)
-- [/accounts/:id](api/account-by-id.md)
-- [/accounts/test](api/account-test.md)
-- [/accounts/:id/test](api/account-by-id-test.md)
-- [/settings/ai](api/settings-ai.md)
-- [/settings/bots](api/settings-bots.md)
-
-### Market data and AI
-
-- [GET /market/symbols](api/market-symbols.md)
-- [GET /market/ticker](api/market-ticker.md)
-- [GET /market/tickers](api/market-tickers.md)
-- [GET /market/klines](api/market-klines.md)
-- [WS /ws/klines](api/ws-klines.md)
-- [POST /ai/proxy](api/ai-proxy.md)
 
 ## Recommended integration order
 

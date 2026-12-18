@@ -1,6 +1,6 @@
 ﻿# GET /health
 
-Checks whether the local TradeArk executor is running. `/` and `/api/health` are aliases that currently return the same payload.
+Check local service availability. `GET /api/health` returns the same health response.
 
 ## Request
 
@@ -41,4 +41,4 @@ curl -fsS http://127.0.0.1:38182/health
 ## Notes
 
 - Use this endpoint first after install, restart, or service recovery.
-- The root path `/` serves the local UI in normal use, but currently still returns the same health payload when requested directly.
+- `GET /` opens the web interface. Use `GET /health` for automated checks.

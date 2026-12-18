@@ -5,7 +5,13 @@ docs_dir: docs
 site_dir: site
 strict: true
 
+extra_css:
+  - assets/studio-docs.css
+extra_javascript:
+  - assets/studio-docs.js
+
 theme:
+  font: false
   name: material
   language: zh
   logo: assets/tradeark_logo.png
@@ -18,6 +24,8 @@ theme:
     - navigation.tabs
     - navigation.sections
     - navigation.top
+    - navigation.tabs.sticky
+    - navigation.path
     - toc.follow
     - search.highlight
     - search.share
@@ -63,7 +71,7 @@ plugins:
                     - Bybit: guides/connect-exchange-keys/bybit.md
                     - Add Keys to TradeArk: guides/connect-exchange-keys/tradeark.md
                 - Top Status Bar: guides/top-bar.md
-                - Markets and Symbols Sidebar: guides/market-sidebar.md
+                - Markets and Symbols: guides/market-sidebar.md
                 - Chart and Timeframe Tools: guides/chart-workspace.md
                 - Bottom-Right AI Analysis: guides/ai-chart-analysis.md
                 - AI Quick Order Modal: guides/ai-quick-order.md
@@ -82,42 +90,41 @@ plugins:
                 - AI and Automation: guides/ai-automation.md
                 - AI Risk Firewall: guides/ai-firewall.md
                 - Updates and Maintenance: guides/update-maintenance.md
-            - Reference:
-                - FAQ: reference/faq.md
-                - API Reference:
-                    - Overview: reference/api.md
-                    - Service and Health:
-                        - GET /health: reference/api/health.md
-                    - Private Read APIs:
-                        - GET /positions: reference/api/positions.md
-                        - GET /balances: reference/api/balances.md
-                        - GET /orders-history: reference/api/orders-history.md
-                        - GET /positions-history: reference/api/positions-history.md
-                        - GET /open-orders: reference/api/open-orders.md
-                        - GET /open-tpsl-orders: reference/api/open-tpsl-orders.md
-                    - Trading Write APIs:
-                        - POST /place-order: reference/api/place-order.md
-                        - POST /cancel-order: reference/api/cancel-order.md
-                        - POST /cancel-open-orders: reference/api/cancel-open-orders.md
-                        - POST /close-all: reference/api/close-all.md
-                        - POST /set-leverage: reference/api/set-leverage.md
-                        - POST /set-margin-mode: reference/api/set-margin-mode.md
-                        - POST /set-tpsl: reference/api/set-tpsl.md
-                        - POST /cancel-tpsl: reference/api/cancel-tpsl.md
-                    - Accounts and Local Settings:
-                        - /accounts: reference/api/accounts.md
-                        - "/accounts/:id": reference/api/account-by-id.md
-                        - /accounts/test: reference/api/account-test.md
-                        - "/accounts/:id/test": reference/api/account-by-id-test.md
-                        - /settings/ai: reference/api/settings-ai.md
-                        - /settings/bots: reference/api/settings-bots.md
-                    - Market Data and AI:
-                        - GET /market/symbols: reference/api/market-symbols.md
-                        - GET /market/ticker: reference/api/market-ticker.md
-                        - GET /market/tickers: reference/api/market-tickers.md
-                        - GET /market/klines: reference/api/market-klines.md
-                        - WS /ws/klines: reference/api/ws-klines.md
-                        - POST /ai/proxy: reference/api/ai-proxy.md
+            - FAQ: reference/faq.md
+            - API Reference:
+                - Overview: reference/api.md
+                - Service and Health:
+                    - GET /health: reference/api/health.md
+                - Private Read APIs:
+                    - GET /positions: reference/api/positions.md
+                    - GET /balances: reference/api/balances.md
+                    - GET /orders-history: reference/api/orders-history.md
+                    - GET /positions-history: reference/api/positions-history.md
+                    - GET /open-orders: reference/api/open-orders.md
+                    - GET /open-tpsl-orders: reference/api/open-tpsl-orders.md
+                - Trading Write APIs:
+                    - POST /place-order: reference/api/place-order.md
+                    - POST /cancel-order: reference/api/cancel-order.md
+                    - POST /cancel-open-orders: reference/api/cancel-open-orders.md
+                    - POST /close-all: reference/api/close-all.md
+                    - POST /set-leverage: reference/api/set-leverage.md
+                    - POST /set-margin-mode: reference/api/set-margin-mode.md
+                    - POST /set-tpsl: reference/api/set-tpsl.md
+                    - POST /cancel-tpsl: reference/api/cancel-tpsl.md
+                - Accounts and Local Settings:
+                    - /accounts: reference/api/accounts.md
+                    - "/accounts/:id": reference/api/account-by-id.md
+                    - /accounts/test: reference/api/account-test.md
+                    - "/accounts/:id/test": reference/api/account-by-id-test.md
+                    - /settings/ai: reference/api/settings-ai.md
+                    - /settings/bots: reference/api/settings-bots.md
+                - Market Data and AI:
+                    - GET /market/symbols: reference/api/market-symbols.md
+                    - GET /market/ticker: reference/api/market-ticker.md
+                    - GET /market/tickers: reference/api/market-tickers.md
+                    - GET /market/klines: reference/api/market-klines.md
+                    - WS /ws/klines: reference/api/ws-klines.md
+                    - POST /ai/proxy: reference/api/ai-proxy.md
 
 markdown_extensions:
   - admonition
@@ -154,7 +161,7 @@ nav:
           - Bybit: guides/connect-exchange-keys/bybit.md
           - 接入 TradeArk: guides/connect-exchange-keys/tradeark.md
       - 顶部状态栏: guides/top-bar.md
-      - 市场与交易对侧栏: guides/market-sidebar.md
+      - 行情与交易对: guides/market-sidebar.md
       - 图表与周期工具: guides/chart-workspace.md
       - 右下角 AI 分析: guides/ai-chart-analysis.md
       - AI 快捷下单窗口: guides/ai-quick-order.md
@@ -173,40 +180,38 @@ nav:
       - AI 与自动化: guides/ai-automation.md
       - AI 防火墙: guides/ai-firewall.md
       - 更新与维护: guides/update-maintenance.md
-  - 参考:
-      - 常见问题: reference/faq.md
-      - API 接口参考:
-          - 总览: reference/api.md
-          - 服务与健康:
-              - GET /health: reference/api/health.md
-          - 私有读接口:
-              - GET /positions: reference/api/positions.md
-              - GET /balances: reference/api/balances.md
-              - GET /orders-history: reference/api/orders-history.md
-              - GET /positions-history: reference/api/positions-history.md
-              - GET /open-orders: reference/api/open-orders.md
-              - GET /open-tpsl-orders: reference/api/open-tpsl-orders.md
-          - 交易写接口:
-              - POST /place-order: reference/api/place-order.md
-              - POST /cancel-order: reference/api/cancel-order.md
-              - POST /cancel-open-orders: reference/api/cancel-open-orders.md
-              - POST /close-all: reference/api/close-all.md
-              - POST /set-leverage: reference/api/set-leverage.md
-              - POST /set-margin-mode: reference/api/set-margin-mode.md
-              - POST /set-tpsl: reference/api/set-tpsl.md
-              - POST /cancel-tpsl: reference/api/cancel-tpsl.md
-          - 账户与本地设置:
-              - /accounts: reference/api/accounts.md
-              - "/accounts/:id": reference/api/account-by-id.md
-              - /accounts/test: reference/api/account-test.md
-              - "/accounts/:id/test": reference/api/account-by-id-test.md
-              - /settings/ai: reference/api/settings-ai.md
-              - /settings/bots: reference/api/settings-bots.md
-          - 市场数据与 AI:
-              - GET /market/symbols: reference/api/market-symbols.md
-              - GET /market/ticker: reference/api/market-ticker.md
-              - GET /market/tickers: reference/api/market-tickers.md
-              - GET /market/klines: reference/api/market-klines.md
-              - WS /ws/klines: reference/api/ws-klines.md
-              - POST /ai/proxy: reference/api/ai-proxy.md
-
+  - 常见问题: reference/faq.md
+  - API 接口参考:
+      - 总览: reference/api.md
+      - 服务与健康:
+          - GET /health: reference/api/health.md
+      - 私有读接口:
+          - GET /positions: reference/api/positions.md
+          - GET /balances: reference/api/balances.md
+          - GET /orders-history: reference/api/orders-history.md
+          - GET /positions-history: reference/api/positions-history.md
+          - GET /open-orders: reference/api/open-orders.md
+          - GET /open-tpsl-orders: reference/api/open-tpsl-orders.md
+      - 交易写接口:
+          - POST /place-order: reference/api/place-order.md
+          - POST /cancel-order: reference/api/cancel-order.md
+          - POST /cancel-open-orders: reference/api/cancel-open-orders.md
+          - POST /close-all: reference/api/close-all.md
+          - POST /set-leverage: reference/api/set-leverage.md
+          - POST /set-margin-mode: reference/api/set-margin-mode.md
+          - POST /set-tpsl: reference/api/set-tpsl.md
+          - POST /cancel-tpsl: reference/api/cancel-tpsl.md
+      - 账户与本地设置:
+          - /accounts: reference/api/accounts.md
+          - "/accounts/:id": reference/api/account-by-id.md
+          - /accounts/test: reference/api/account-test.md
+          - "/accounts/:id/test": reference/api/account-by-id-test.md
+          - /settings/ai: reference/api/settings-ai.md
+          - /settings/bots: reference/api/settings-bots.md
+      - 市场数据与 AI:
+          - GET /market/symbols: reference/api/market-symbols.md
+          - GET /market/ticker: reference/api/market-ticker.md
+          - GET /market/tickers: reference/api/market-tickers.md
+          - GET /market/klines: reference/api/market-klines.md
+          - WS /ws/klines: reference/api/ws-klines.md
+          - POST /ai/proxy: reference/api/ai-proxy.md
