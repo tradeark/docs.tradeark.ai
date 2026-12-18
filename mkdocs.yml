@@ -6,9 +6,9 @@ site_dir: site
 strict: true
 
 extra_css:
-  - assets/studio-docs.css
+  - assets/studio-docs.css?v=8f3b18f
 extra_javascript:
-  - assets/studio-docs.js
+  - assets/studio-docs.js?v=8f3b18f
 
 theme:
   font: false
