@@ -7,7 +7,17 @@ This page only does one thing: it helps you build a mental map of the TradeArk U
 !!! tip "Understand the map before you operate"
     On your first use, do not rush into order placement. Match this overview against your own screen first, then learn each area step by step.
 
-The current main UI can be understood as four regions:
+## Switch interface themes
+
+Open **Settings → Interface theme** in the top right. The same choices are available during first-time setup and on the sign-in screen.
+
+- **Classic** uses the original trading workspace.
+- **Studio** puts markets in a horizontal strip above the trading workspace and gives the firewall a sidebar on wide screens.
+- **Pro terminal** puts the chart to the left, with markets and order entry on the right and more compact forms and tables.
+
+Selecting a theme reloads the current page. The browser remembers your choice. Save other settings before switching.
+
+The screenshot shows the Classic layout with four regions:
 
 1. Top status and entry bar
 2. Left market and symbol sidebar
