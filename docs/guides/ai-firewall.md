@@ -19,14 +19,16 @@ Select **AI Firewall** at the top. Use the left navigation on wide screens or sw
 
 | Tab | Task |
 | --- | --- |
-| Overview | Check active clients, call frequency and recent blocks |
+| Overview | Check enabled clients, monitor health, requests and blocks over 24 hours, pending approvals and recent activity |
 | AI Call Guard | Select **+** to add a client and limit its accounts and actions |
-| Real-time Guard | Select **+** to choose an account and polling interval |
+| Real-time Guard | Set the account guard to follow AI or use its own mode. Select **+** to choose an account and polling interval |
 | Response Actions | Review which actions a rule can trigger |
 | Audit Log | Inspect requests by client |
 | Blocks & Response | Review blocked requests and follow-up actions |
 
 !!! warning "Check the active mode"
+    In the development build, **Simple** and **Advanced** change the layout only. The control below the navigation sets the firewall mode. Overview indicates when the available audit history limits the statistics.
+
     In the development build, Advanced mode offers three choices. **Observe** logs AI policy matches, **Enforce** blocks violations, and **Off** pauses both AI policies and account monitoring. Switching preserves existing freezes and does not change the exchange account between demo and live. Independently configured account monitors resume their own mode when re-enabled. Check the monitor status under the switch.
 
     Mode changes save automatically after any requested confirmation. Save pending rule edits first. In older versions, enable the firewall, select **Enforce (block)** and click **Save firewall settings**. Verify on a demo account first.
