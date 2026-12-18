@@ -1509,6 +1509,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#development-build-protections" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Development build protections
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#what-the-firewall-is-protecting" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2865,6 +2876,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#development-build-protections" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Development build protections
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#what-the-firewall-is-protecting" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3076,6 +3098,18 @@
 <p class="admonition-title">Check the active mode</p>
 <p><strong>Observe (log only)</strong> does not block requests. To enable blocking, verify the rules and account scope, enable the firewall, select <strong>Enforce (block)</strong> and click <strong>Save firewall settings</strong>. Verify on a demo account first.</p>
 </div>
+<h2 id="development-build-protections">Development build protections<a class="headerlink" href="#development-build-protections" title="Permanent link">&para;</a></h2>
+<div class="admonition warning">
+<p class="admonition-title">Version and scope</p>
+<p>These features require the updated client and service. Publishing this guide does not upgrade your installation. Save and reload your settings on a demo account first. Switching to Off or Observe leaves existing freezes in place.</p>
+</div>
+<ul>
+<li><strong>Modes</strong>. The monitor inherits the global mode unless you override it. Observe records matches without canceling orders, closing positions or freezing accounts. In Enforce, enabled account budgets cover orders submitted through TradeArk by API clients, AI, copy trading and bots. Orders sent directly to an exchange are outside this gate.</li>
+<li><strong>Budgets</strong>. Set order and daily notional limits, leverage and duplicate limits, reduce-only mode or a freshness requirement. Daily limits use UTC and estimated notional at submission. Rejected or timed-out requests can consume capacity. Dry runs leave counters unchanged.</li>
+<li><strong>Drawdown and data gaps</strong>. Drawdown uses the recorded peak of estimated equity, calculated from USD, USDT and USDC balances plus unrealized derivatives P&amp;L. Deposits and withdrawals affect this estimate. Missing data interrupts sustained conditions. Enable the freshness check to block new exposure during gaps.</li>
+<li><strong>Approval and scope</strong>. Approve within five minutes. The next monitor pass checks the conditions again. Restarting clears pending approvals. A single-position close requires an unambiguous symbol and side. An account close may affect every swap position. Verify partial failures and timeouts at the exchange before retrying.</li>
+<li><strong>Required protection</strong>. A trigger price does not establish attached TP/SL coverage. A mandatory protection rule blocks opening swaps when the order interface cannot verify the required protection. It does not place replacement stops.</li>
+</ul>
 <h2 id="what-the-firewall-is-protecting">What the firewall is protecting<a class="headerlink" href="#what-the-firewall-is-protecting" title="Permanent link">&para;</a></h2>
 <p>The firewall sits between an AI client and exchange write actions such as:</p>
 <ul>
