@@ -2,6 +2,17 @@
 
 TradeArk includes a local AI risk firewall for OpenClaw, Codex, Claude Code, and similar local agent workflows. Its purpose is simple: let AI use the local trading surface without giving the AI unrestricted raw exchange credentials.
 
+## Start in simple mode (development build)
+
+New users start in simple mode. Use the mode switch at the top right to open the full editor. Your browser remembers your choice. If your installed version still opens the original editor, skip to the next section.
+
+1. Start quick setup. Choose AI permissions, account monitoring, or both.
+2. Select an assistant and the accounts to protect. Try a demo account first. Live accounts require an additional confirmation at the last step.
+3. AI permissions start as read-only. Before allowing trades, review the per-order and daily limits, leverage, and frequency. Account monitoring starts with alerts only. Configure a notification channel for external alerts. Optional duplicate and stale-data checks also apply to manual, bot, and copy orders submitted through TradeArk for that account.
+4. Preview the examples. The preview sends no orders. Confirm to add the rules. Use the full editor to change an existing monitor or resolve conflicting modes.
+
+After saving, follow the connection instructions for the new client. The self-check can simulate a blocked request. To verify the assistant is actually using the client, send a read-only query under that identity and check the client name and time in the activity log. Requests made directly at the exchange bypass TradeArk.
+
 ## Find the firewall controls in Studio
 
 Select **AI Firewall** at the top. Use the left navigation on wide screens or swipe across the tabs on smaller screens. Select a client or monitor to see its policy in the center and activity on the right. Scroll down on mobile.
