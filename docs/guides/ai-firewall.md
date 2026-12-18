@@ -18,6 +18,17 @@ Select **AI Firewall** at the top. Use the left navigation on wide screens or sw
 !!! warning "Check the active mode"
     **Observe (log only)** does not block requests. To enable blocking, verify the rules and account scope, enable the firewall, select **Enforce (block)** and click **Save firewall settings**. Verify on a demo account first.
 
+## Development build protections
+
+!!! warning "Version and scope"
+    These features require the updated client and service. Publishing this guide does not upgrade your installation. Save and reload your settings on a demo account first. Switching to Off or Observe leaves existing freezes in place.
+
+- **Modes**. The monitor inherits the global mode unless you override it. Observe records matches without canceling orders, closing positions or freezing accounts. In Enforce, enabled account budgets cover orders submitted through TradeArk by API clients, AI, copy trading and bots. Orders sent directly to an exchange are outside this gate.
+- **Budgets**. Set order and daily notional limits, leverage and duplicate limits, reduce-only mode or a freshness requirement. Daily limits use UTC and estimated notional at submission. Rejected or timed-out requests can consume capacity. Dry runs leave counters unchanged.
+- **Drawdown and data gaps**. Drawdown uses the recorded peak of estimated equity, calculated from USD, USDT and USDC balances plus unrealized derivatives P&L. Deposits and withdrawals affect this estimate. Missing data interrupts sustained conditions. Enable the freshness check to block new exposure during gaps.
+- **Approval and scope**. Approve within five minutes. The next monitor pass checks the conditions again. Restarting clears pending approvals. A single-position close requires an unambiguous symbol and side. An account close may affect every swap position. Verify partial failures and timeouts at the exchange before retrying.
+- **Required protection**. A trigger price does not establish attached TP/SL coverage. A mandatory protection rule blocks opening swaps when the order interface cannot verify the required protection. It does not place replacement stops.
+
 ## What the firewall is protecting
 
 The firewall sits between an AI client and exchange write actions such as:
