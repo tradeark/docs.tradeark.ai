@@ -27,7 +27,9 @@ Select **AI Firewall** at the top. Use the left navigation on wide screens or sw
 | Blocks & Response | Review blocked requests and follow-up actions |
 
 !!! warning "Check the active mode"
-    **Observe (log only)** does not block requests. To enable blocking, verify the rules and account scope, enable the firewall, select **Enforce (block)** and click **Save firewall settings**. Verify on a demo account first.
+    In the development build, Advanced mode offers three choices. **Observe** logs AI policy matches, **Enforce** blocks violations, and **Off** pauses both AI policies and account monitoring. Switching preserves existing freezes and does not change the exchange account between demo and live. Independently configured account monitors resume their own mode when re-enabled. Check the monitor status under the switch.
+
+    Mode changes save automatically after any requested confirmation. Save pending rule edits first. In older versions, enable the firewall, select **Enforce (block)** and click **Save firewall settings**. Verify on a demo account first.
 
 ## Development build protections
 
