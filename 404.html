@@ -1,22 +1,36 @@
 
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="zh-TW" class="no-js">
   <head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="User guide for the TradeArk local-first trading workstation">
+        <meta name="description" content="TradeArk 本機交易工作臺使用手冊">
       
       
       
       
       
       
+        
+          <link rel="alternate" href="/reference/api/ws-klines/" hreflang="en">
+        
+          <link rel="alternate" href="/de/reference/api/ws-klines/" hreflang="de">
+        
+          <link rel="alternate" href="/fr/reference/api/ws-klines/" hreflang="fr">
+        
+          <link rel="alternate" href="/it/reference/api/ws-klines/" hreflang="it">
+        
+          <link rel="alternate" href="/ja/reference/api/ws-klines/" hreflang="ja">
+        
+          <link rel="alternate" href="/es/reference/api/ws-klines/" hreflang="es">
+        
+          <link rel="alternate" href="/pt/reference/api/ws-klines/" hreflang="pt">
         
           <link rel="alternate" href="/zh/reference/api/ws-klines/" hreflang="zh">
         
-          <link rel="alternate" href="/reference/api/ws-klines/" hreflang="en">
+          <link rel="alternate" href="/zh-TW/reference/api/ws-klines/" hreflang="zh-TW">
         
       
       
@@ -25,7 +39,7 @@
     
     
       
-        <title>TradeArk User Manual</title>
+        <title>TradeArk 使用手冊</title>
       
     
     
@@ -82,8 +96,8 @@
   
 
 <header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
-  <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="/." title="TradeArk User Manual" class="md-header__button md-logo" aria-label="TradeArk User Manual" data-md-component="logo">
+  <nav class="md-header__inner md-grid" aria-label="頁首">
+    <a href="/zh-TW/" title="TradeArk 使用手冊" class="md-header__button md-logo" aria-label="TradeArk 使用手冊" data-md-component="logo">
       
   <img src="/assets/tradeark_logo.png" alt="logo">
 
@@ -96,7 +110,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            TradeArk User Manual
+            TradeArk 使用手冊
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -128,11 +142,53 @@
       <div class="md-header__option">
   <div class="md-select">
     
-    <button class="md-header__button md-icon" aria-label="Select language">
+    <button class="md-header__button md-icon" aria-label="選擇語言">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
     </button>
     <div class="md-select__inner">
       <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="/reference/api/ws-klines/" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="/de/reference/api/ws-klines/" hreflang="de" class="md-select__link">
+              Deutsch
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="/fr/reference/api/ws-klines/" hreflang="fr" class="md-select__link">
+              Français
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="/it/reference/api/ws-klines/" hreflang="it" class="md-select__link">
+              Italiano
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="/ja/reference/api/ws-klines/" hreflang="ja" class="md-select__link">
+              日本語
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="/es/reference/api/ws-klines/" hreflang="es" class="md-select__link">
+              Español
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="/pt/reference/api/ws-klines/" hreflang="pt" class="md-select__link">
+              Português
+            </a>
+          </li>
         
           <li class="md-select__item">
             <a href="/zh/reference/api/ws-klines/" hreflang="zh" class="md-select__link">
@@ -141,8 +197,8 @@
           </li>
         
           <li class="md-select__item">
-            <a href="/reference/api/ws-klines/" hreflang="en" class="md-select__link">
-              English
+            <a href="/zh-TW/reference/api/ws-klines/" hreflang="zh-TW" class="md-select__link">
+              繁體中文
             </a>
           </li>
         
@@ -162,21 +218,21 @@
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <input type="text" class="md-search__input" name="query" aria-label="搜尋" placeholder="搜尋" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
       <label class="md-search__icon md-icon" for="__search">
         
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
         
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
       </label>
-      <nav class="md-search__options" aria-label="Search">
+      <nav class="md-search__options" aria-label="搜尋">
         
-          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="分享" aria-label="分享" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
             
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
           </a>
         
-        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+        <button type="reset" class="md-search__icon md-icon" title="清除" aria-label="清除" tabindex="-1">
           
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
         </button>
@@ -187,7 +243,7 @@
       <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
         <div class="md-search-result" data-md-component="search-result">
           <div class="md-search-result__meta">
-            Initializing search
+            正在初始化搜尋引擎
           </div>
           <ol class="md-search-result__list" role="presentation"></ol>
         </div>
@@ -202,7 +258,7 @@
   
     
       
-<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+<nav class="md-tabs" aria-label="標籤" data-md-component="tabs">
   <div class="md-grid">
     <ul class="md-tabs__list">
       
@@ -212,13 +268,13 @@
   
   
     <li class="md-tabs__item">
-      <a href="/." class="md-tabs__link">
+      <a href="/zh-TW/" class="md-tabs__link">
         
   
   
     
   
-  Home
+  首頁
 
       </a>
     </li>
@@ -233,11 +289,11 @@
     
     
       <li class="md-tabs__item">
-        <a href="/getting-started/installation/" class="md-tabs__link">
+        <a href="/zh-TW/getting-started/installation/" class="md-tabs__link">
           
   
   
-  Getting Started
+  開始使用
 
         </a>
       </li>
@@ -260,11 +316,11 @@
     
     
       <li class="md-tabs__item">
-        <a href="/guides/connect-exchange-keys/" class="md-tabs__link">
+        <a href="/zh-TW/guides/connect-exchange-keys/" class="md-tabs__link">
           
   
   
-  Interface Guide
+  界面詳解
 
         </a>
       </li>
@@ -283,11 +339,11 @@
     
     
       <li class="md-tabs__item">
-        <a href="/guides/manual-trading/" class="md-tabs__link">
+        <a href="/zh-TW/guides/manual-trading/" class="md-tabs__link">
           
   
   
-  Workflows
+  操作流程
 
         </a>
       </li>
@@ -301,13 +357,13 @@
   
   
     <li class="md-tabs__item">
-      <a href="/reference/faq/" class="md-tabs__link">
+      <a href="/zh-TW/reference/faq/" class="md-tabs__link">
         
   
   
     
   
-  FAQ
+  常見問題
 
       </a>
     </li>
@@ -322,11 +378,11 @@
     
     
       <li class="md-tabs__item">
-        <a href="/reference/api/" class="md-tabs__link">
+        <a href="/zh-TW/reference/api/" class="md-tabs__link">
           
   
   
-  API Reference
+  API 介面參考
 
         </a>
       </li>
@@ -360,14 +416,14 @@
   
 
 
-<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="導覽列" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="/." title="TradeArk User Manual" class="md-nav__button md-logo" aria-label="TradeArk User Manual" data-md-component="logo">
+    <a href="/zh-TW/" title="TradeArk 使用手冊" class="md-nav__button md-logo" aria-label="TradeArk 使用手冊" data-md-component="logo">
       
   <img src="/assets/tradeark_logo.png" alt="logo">
 
     </a>
-    TradeArk User Manual
+    TradeArk 使用手冊
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -379,14 +435,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/." class="md-nav__link">
+      <a href="/zh-TW/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Home
+    首頁
   
 
     
@@ -429,7 +485,7 @@
   <span class="md-ellipsis">
     
   
-    Getting Started
+    開始使用
   
 
     
@@ -445,7 +501,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Getting Started
+    開始使用
   
 
           </label>
@@ -458,14 +514,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/getting-started/installation/" class="md-nav__link">
+      <a href="/zh-TW/getting-started/installation/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Installation
+    安裝部署
   
 
     
@@ -486,14 +542,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/getting-started/first-run/" class="md-nav__link">
+      <a href="/zh-TW/getting-started/first-run/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    First Run
+    首次啟動
   
 
     
@@ -514,14 +570,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/ui-tour/" class="md-nav__link">
+      <a href="/zh-TW/guides/ui-tour/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    UI Overview
+    界面總覽
   
 
     
@@ -542,14 +598,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/add-account/" class="md-nav__link">
+      <a href="/zh-TW/guides/add-account/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Add Accounts
+    新增帳戶
   
 
     
@@ -600,7 +656,7 @@
   <span class="md-ellipsis">
     
   
-    Interface Guide
+    界面詳解
   
 
     
@@ -616,7 +672,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Interface Guide
+    界面詳解
   
 
           </label>
@@ -652,7 +708,7 @@
   <span class="md-ellipsis">
     
   
-    Connect Exchange API Keys
+    連接交易所金鑰
   
 
     
@@ -668,7 +724,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Connect Exchange API Keys
+    連接交易所金鑰
   
 
           </label>
@@ -681,14 +737,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/connect-exchange-keys/" class="md-nav__link">
+      <a href="/zh-TW/guides/connect-exchange-keys/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Overview
+    教程總覽
   
 
     
@@ -709,7 +765,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/connect-exchange-keys/okx/" class="md-nav__link">
+      <a href="/zh-TW/guides/connect-exchange-keys/okx/" class="md-nav__link">
         
   
   
@@ -737,7 +793,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/connect-exchange-keys/binance/" class="md-nav__link">
+      <a href="/zh-TW/guides/connect-exchange-keys/binance/" class="md-nav__link">
         
   
   
@@ -765,7 +821,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/connect-exchange-keys/bitget/" class="md-nav__link">
+      <a href="/zh-TW/guides/connect-exchange-keys/bitget/" class="md-nav__link">
         
   
   
@@ -793,7 +849,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/connect-exchange-keys/gate/" class="md-nav__link">
+      <a href="/zh-TW/guides/connect-exchange-keys/gate/" class="md-nav__link">
         
   
   
@@ -821,7 +877,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/connect-exchange-keys/bybit/" class="md-nav__link">
+      <a href="/zh-TW/guides/connect-exchange-keys/bybit/" class="md-nav__link">
         
   
   
@@ -849,14 +905,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/connect-exchange-keys/tradeark/" class="md-nav__link">
+      <a href="/zh-TW/guides/connect-exchange-keys/tradeark/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Add Keys to TradeArk
+    接入 TradeArk
   
 
     
@@ -885,14 +941,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/top-bar/" class="md-nav__link">
+      <a href="/zh-TW/guides/top-bar/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Top Status Bar
+    頂部狀態欄
   
 
     
@@ -913,14 +969,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/market-sidebar/" class="md-nav__link">
+      <a href="/zh-TW/guides/market-sidebar/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Markets and Symbols
+    行情與交易對
   
 
     
@@ -941,14 +997,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/chart-workspace/" class="md-nav__link">
+      <a href="/zh-TW/guides/chart-workspace/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Chart and Timeframe Tools
+    圖表與周期工具
   
 
     
@@ -969,14 +1025,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/ai-chart-analysis/" class="md-nav__link">
+      <a href="/zh-TW/guides/ai-chart-analysis/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Bottom-Right AI Analysis
+    右下角 AI 分析
   
 
     
@@ -997,14 +1053,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/ai-quick-order/" class="md-nav__link">
+      <a href="/zh-TW/guides/ai-quick-order/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    AI Quick Order Modal
+    AI 快捷下單窗口
   
 
     
@@ -1025,14 +1081,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/auto-trade-launcher/" class="md-nav__link">
+      <a href="/zh-TW/guides/auto-trade-launcher/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    One-Click Auto Trade
+    一鍵自動做單
   
 
     
@@ -1053,14 +1109,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/positions-tab/" class="md-nav__link">
+      <a href="/zh-TW/guides/positions-tab/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Positions Tab
+    持倉頁
   
 
     
@@ -1081,14 +1137,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/open-orders-tab/" class="md-nav__link">
+      <a href="/zh-TW/guides/open-orders-tab/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Open Orders Tab
+    掛單頁
   
 
     
@@ -1109,14 +1165,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/order-history-tab/" class="md-nav__link">
+      <a href="/zh-TW/guides/order-history-tab/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Order History Tab
+    歷史委托頁
   
 
     
@@ -1137,14 +1193,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/position-history-tab/" class="md-nav__link">
+      <a href="/zh-TW/guides/position-history-tab/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Position History Tab
+    歷史持倉頁
   
 
     
@@ -1165,14 +1221,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/auto-trade-tab/" class="md-nav__link">
+      <a href="/zh-TW/guides/auto-trade-tab/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Auto Trade Tab
+    自動做單頁
   
 
     
@@ -1193,14 +1249,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/assets-tab/" class="md-nav__link">
+      <a href="/zh-TW/guides/assets-tab/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Assets Tab
+    資產頁
   
 
     
@@ -1221,14 +1277,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/order-panel/" class="md-nav__link">
+      <a href="/zh-TW/guides/order-panel/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Right Order Panel
+    右側下單面板
   
 
     
@@ -1249,14 +1305,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/account-center/" class="md-nav__link">
+      <a href="/zh-TW/guides/account-center/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Account Center
+    帳戶管理窗口
   
 
     
@@ -1277,14 +1333,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/ai-model-center/" class="md-nav__link">
+      <a href="/zh-TW/guides/ai-model-center/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    AI Model Center
+    AI 模型窗口
   
 
     
@@ -1335,7 +1391,7 @@
   <span class="md-ellipsis">
     
   
-    Workflows
+    操作流程
   
 
     
@@ -1351,7 +1407,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Workflows
+    操作流程
   
 
           </label>
@@ -1364,14 +1420,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/manual-trading/" class="md-nav__link">
+      <a href="/zh-TW/guides/manual-trading/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Manual Trading
+    手動交易
   
 
     
@@ -1392,14 +1448,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/ai-automation/" class="md-nav__link">
+      <a href="/zh-TW/guides/ai-automation/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    AI and Automation
+    AI 與自動化
   
 
     
@@ -1420,14 +1476,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/ai-firewall/" class="md-nav__link">
+      <a href="/zh-TW/guides/ai-firewall/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    AI Risk Firewall
+    AI 防火墻
   
 
     
@@ -1448,14 +1504,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/guides/update-maintenance/" class="md-nav__link">
+      <a href="/zh-TW/guides/update-maintenance/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Updates and Maintenance
+    更新與維護
   
 
     
@@ -1483,14 +1539,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/faq/" class="md-nav__link">
+      <a href="/zh-TW/reference/faq/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    FAQ
+    常見問題
   
 
     
@@ -1533,7 +1589,7 @@
   <span class="md-ellipsis">
     
   
-    API Reference
+    API 介面參考
   
 
     
@@ -1549,7 +1605,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    API Reference
+    API 介面參考
   
 
           </label>
@@ -1562,14 +1618,14 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Overview
+    總覽
   
 
     
@@ -1613,7 +1669,7 @@
   <span class="md-ellipsis">
     
   
-    Service and Health
+    服務與健康
   
 
     
@@ -1629,7 +1685,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Service and Health
+    服務與健康
   
 
           </label>
@@ -1642,7 +1698,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/health/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/health/" class="md-nav__link">
         
   
   
@@ -1701,7 +1757,7 @@
   <span class="md-ellipsis">
     
   
-    Private Read APIs
+    私有讀介面
   
 
     
@@ -1717,7 +1773,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Private Read APIs
+    私有讀介面
   
 
           </label>
@@ -1730,7 +1786,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/positions/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/positions/" class="md-nav__link">
         
   
   
@@ -1758,7 +1814,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/balances/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/balances/" class="md-nav__link">
         
   
   
@@ -1786,7 +1842,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/orders-history/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/orders-history/" class="md-nav__link">
         
   
   
@@ -1814,7 +1870,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/positions-history/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/positions-history/" class="md-nav__link">
         
   
   
@@ -1842,7 +1898,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/open-orders/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/open-orders/" class="md-nav__link">
         
   
   
@@ -1870,7 +1926,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/open-tpsl-orders/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/open-tpsl-orders/" class="md-nav__link">
         
   
   
@@ -1929,7 +1985,7 @@
   <span class="md-ellipsis">
     
   
-    Trading Write APIs
+    交易寫介面
   
 
     
@@ -1945,7 +2001,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Trading Write APIs
+    交易寫介面
   
 
           </label>
@@ -1958,7 +2014,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/place-order/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/place-order/" class="md-nav__link">
         
   
   
@@ -1986,7 +2042,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/cancel-order/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/cancel-order/" class="md-nav__link">
         
   
   
@@ -2014,7 +2070,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/cancel-open-orders/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/cancel-open-orders/" class="md-nav__link">
         
   
   
@@ -2042,7 +2098,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/close-all/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/close-all/" class="md-nav__link">
         
   
   
@@ -2070,7 +2126,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/set-leverage/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/set-leverage/" class="md-nav__link">
         
   
   
@@ -2098,7 +2154,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/set-margin-mode/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/set-margin-mode/" class="md-nav__link">
         
   
   
@@ -2126,7 +2182,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/set-tpsl/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/set-tpsl/" class="md-nav__link">
         
   
   
@@ -2154,7 +2210,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/cancel-tpsl/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/cancel-tpsl/" class="md-nav__link">
         
   
   
@@ -2213,7 +2269,7 @@
   <span class="md-ellipsis">
     
   
-    Accounts and Local Settings
+    帳戶與本地設定
   
 
     
@@ -2229,7 +2285,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Accounts and Local Settings
+    帳戶與本地設定
   
 
           </label>
@@ -2242,7 +2298,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/accounts/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/accounts/" class="md-nav__link">
         
   
   
@@ -2270,7 +2326,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/account-by-id/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/account-by-id/" class="md-nav__link">
         
   
   
@@ -2298,7 +2354,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/account-test/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/account-test/" class="md-nav__link">
         
   
   
@@ -2326,7 +2382,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/account-by-id-test/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/account-by-id-test/" class="md-nav__link">
         
   
   
@@ -2354,7 +2410,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/settings-ai/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/settings-ai/" class="md-nav__link">
         
   
   
@@ -2382,7 +2438,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/settings-bots/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/settings-bots/" class="md-nav__link">
         
   
   
@@ -2441,7 +2497,7 @@
   <span class="md-ellipsis">
     
   
-    Market Data and AI
+    市場資料與 AI
   
 
     
@@ -2457,7 +2513,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Market Data and AI
+    市場資料與 AI
   
 
           </label>
@@ -2470,7 +2526,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/market-symbols/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/market-symbols/" class="md-nav__link">
         
   
   
@@ -2498,7 +2554,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/market-ticker/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/market-ticker/" class="md-nav__link">
         
   
   
@@ -2526,7 +2582,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/market-tickers/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/market-tickers/" class="md-nav__link">
         
   
   
@@ -2554,7 +2610,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/market-klines/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/market-klines/" class="md-nav__link">
         
   
   
@@ -2582,7 +2638,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/ws-klines/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/ws-klines/" class="md-nav__link">
         
   
   
@@ -2610,7 +2666,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/reference/api/ai-proxy/" class="md-nav__link">
+      <a href="/zh-TW/reference/api/ai-proxy/" class="md-nav__link">
         
   
   
@@ -2659,7 +2715,7 @@
                   <div class="md-sidebar__inner">
                     
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<nav class="md-nav md-nav--secondary" aria-label="目錄">
   
   
   
@@ -2695,7 +2751,7 @@
           <button type="button" class="md-top md-icon" data-md-component="top" hidden>
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
-  Back to top
+  回到頂端
 </button>
         
       </main>
@@ -2727,7 +2783,7 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "/", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.tabs.sticky", "navigation.path", "toc.follow", "search.highlight", "search.share", "content.code.copy"], "search": "/assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "/", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.tabs.sticky", "navigation.path", "toc.follow", "search.highlight", "search.share", "content.code.copy"], "search": "/assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u8907\u88fd", "clipboard.copy": "\u8907\u88fd", "search.result.more.one": "\u6b64\u9801\u5c1a\u6709 1 \u500b\u7b26\u5408\u7684\u9805\u76ee", "search.result.more.other": "\u6b64\u9801\u5c1a\u6709 # \u500b\u7b26\u5408\u7684\u9805\u76ee", "search.result.none": "\u6c92\u6709\u7b26\u5408\u7684\u9805\u76ee", "search.result.one": "\u627e\u5230 1 \u500b\u7b26\u5408\u7684\u9805\u76ee", "search.result.other": "\u627e\u5230 # \u500b\u7b26\u5408\u7684\u9805\u76ee", "search.result.placeholder": "\u6253\u5b57\u9032\u884c\u641c\u5c0b", "search.result.term.missing": "\u7f3a\u5c11\u5b57\u8a5e", "select.version": "\u9078\u64c7\u7248\u672c"}, "version": null}</script>
     
     
       <script src="/assets/javascripts/bundle.79ae519e.min.js"></script>
