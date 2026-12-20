@@ -39,12 +39,6 @@ plugins:
       reconfigure_material: true
       reconfigure_search: true
       languages:
-        - locale: zh
-          name: 简体中文
-          build: true
-          link: /zh/
-          theme:
-            language: zh
         - locale: en
           name: English
           default: true
@@ -119,6 +113,558 @@ plugins:
                     - /settings/ai: reference/api/settings-ai.md
                     - /settings/bots: reference/api/settings-bots.md
                 - Market Data and AI:
+                    - GET /market/symbols: reference/api/market-symbols.md
+                    - GET /market/ticker: reference/api/market-ticker.md
+                    - GET /market/tickers: reference/api/market-tickers.md
+                    - GET /market/klines: reference/api/market-klines.md
+                    - WS /ws/klines: reference/api/ws-klines.md
+                    - POST /ai/proxy: reference/api/ai-proxy.md
+        - locale: de
+          name: Deutsch
+          link: /de/
+          site_name: TradeArk-Benutzerhandbuch
+          site_description: TradeArk-Benutzerhandbuch
+          theme:
+            language: de
+          nav:
+            - Startseite: index.md
+            - Erste Schritte:
+                - Installation: getting-started/installation.md
+                - Erster Start: getting-started/first-run.md
+                - Oberfläche: guides/ui-tour.md
+                - Konten hinzufügen: guides/add-account.md
+            - Oberfläche:
+                - API-Schlüssel verbinden:
+                    - Übersicht: guides/connect-exchange-keys/index.md
+                    - OKX: guides/connect-exchange-keys/okx.md
+                    - Binance: guides/connect-exchange-keys/binance.md
+                    - Bitget: guides/connect-exchange-keys/bitget.md
+                    - Gate.io: guides/connect-exchange-keys/gate.md
+                    - Bybit: guides/connect-exchange-keys/bybit.md
+                    - Schlüssel hinzufügen: guides/connect-exchange-keys/tradeark.md
+                - Statusleiste: guides/top-bar.md
+                - Märkte und Symbole: guides/market-sidebar.md
+                - Chart und Zeitrahmen: guides/chart-workspace.md
+                - KI-Analyse: guides/ai-chart-analysis.md
+                - KI-Schnellorder: guides/ai-quick-order.md
+                - Autohandel starten: guides/auto-trade-launcher.md
+                - Positionen: guides/positions-tab.md
+                - Offene Orders: guides/open-orders-tab.md
+                - Orderverlauf: guides/order-history-tab.md
+                - Positionsverlauf: guides/position-history-tab.md
+                - Autohandel: guides/auto-trade-tab.md
+                - Guthaben: guides/assets-tab.md
+                - Ordermaske: guides/order-panel.md
+                - Kontoverwaltung: guides/account-center.md
+                - KI-Modelle: guides/ai-model-center.md
+            - Abläufe:
+                - Manueller Handel: guides/manual-trading.md
+                - KI und Automatisierung: guides/ai-automation.md
+                - KI-Firewall: guides/ai-firewall.md
+                - Updates und Wartung: guides/update-maintenance.md
+            - FAQ: reference/faq.md
+            - API-Referenz:
+                - Übersicht: reference/api.md
+                - Dienststatus:
+                    - GET /health: reference/api/health.md
+                - Private Lesezugriffe:
+                    - GET /positions: reference/api/positions.md
+                    - GET /balances: reference/api/balances.md
+                    - GET /orders-history: reference/api/orders-history.md
+                    - GET /positions-history: reference/api/positions-history.md
+                    - GET /open-orders: reference/api/open-orders.md
+                    - GET /open-tpsl-orders: reference/api/open-tpsl-orders.md
+                - Handelsaufträge:
+                    - POST /place-order: reference/api/place-order.md
+                    - POST /cancel-order: reference/api/cancel-order.md
+                    - POST /cancel-open-orders: reference/api/cancel-open-orders.md
+                    - POST /close-all: reference/api/close-all.md
+                    - POST /set-leverage: reference/api/set-leverage.md
+                    - POST /set-margin-mode: reference/api/set-margin-mode.md
+                    - POST /set-tpsl: reference/api/set-tpsl.md
+                    - POST /cancel-tpsl: reference/api/cancel-tpsl.md
+                - Konten und Einstellungen:
+                    - /accounts: reference/api/accounts.md
+                    - "/accounts/:id": reference/api/account-by-id.md
+                    - /accounts/test: reference/api/account-test.md
+                    - "/accounts/:id/test": reference/api/account-by-id-test.md
+                    - /settings/ai: reference/api/settings-ai.md
+                    - /settings/bots: reference/api/settings-bots.md
+                - Marktdaten und KI:
+                    - GET /market/symbols: reference/api/market-symbols.md
+                    - GET /market/ticker: reference/api/market-ticker.md
+                    - GET /market/tickers: reference/api/market-tickers.md
+                    - GET /market/klines: reference/api/market-klines.md
+                    - WS /ws/klines: reference/api/ws-klines.md
+                    - POST /ai/proxy: reference/api/ai-proxy.md
+        - locale: fr
+          name: Français
+          link: /fr/
+          site_name: Guide utilisateur TradeArk
+          site_description: Guide utilisateur TradeArk
+          theme:
+            language: fr
+          nav:
+            - Accueil: index.md
+            - Premiers pas:
+                - Installation: getting-started/installation.md
+                - Premier lancement: getting-started/first-run.md
+                - Interface: guides/ui-tour.md
+                - Ajouter des comptes: guides/add-account.md
+            - Guide de l’interface:
+                - Connecter les clés API:
+                    - Vue d’ensemble: guides/connect-exchange-keys/index.md
+                    - OKX: guides/connect-exchange-keys/okx.md
+                    - Binance: guides/connect-exchange-keys/binance.md
+                    - Bitget: guides/connect-exchange-keys/bitget.md
+                    - Gate.io: guides/connect-exchange-keys/gate.md
+                    - Bybit: guides/connect-exchange-keys/bybit.md
+                    - Ajouter des clés: guides/connect-exchange-keys/tradeark.md
+                - Barre d’état: guides/top-bar.md
+                - Marchés et symboles: guides/market-sidebar.md
+                - Graphique et périodes: guides/chart-workspace.md
+                - Analyse IA: guides/ai-chart-analysis.md
+                - Ordre rapide IA: guides/ai-quick-order.md
+                - Démarrer le trading automatique: guides/auto-trade-launcher.md
+                - Positions: guides/positions-tab.md
+                - Ordres ouverts: guides/open-orders-tab.md
+                - Historique des ordres: guides/order-history-tab.md
+                - Historique des positions: guides/position-history-tab.md
+                - Trading automatique: guides/auto-trade-tab.md
+                - Actifs: guides/assets-tab.md
+                - Panneau d’ordres: guides/order-panel.md
+                - Gestion des comptes: guides/account-center.md
+                - Modèles IA: guides/ai-model-center.md
+            - Procédures:
+                - Trading manuel: guides/manual-trading.md
+                - IA et automatisation: guides/ai-automation.md
+                - Pare-feu IA: guides/ai-firewall.md
+                - Mises à jour et maintenance: guides/update-maintenance.md
+            - FAQ: reference/faq.md
+            - Référence API:
+                - Vue d’ensemble: reference/api.md
+                - État du service:
+                    - GET /health: reference/api/health.md
+                - Lecture privée:
+                    - GET /positions: reference/api/positions.md
+                    - GET /balances: reference/api/balances.md
+                    - GET /orders-history: reference/api/orders-history.md
+                    - GET /positions-history: reference/api/positions-history.md
+                    - GET /open-orders: reference/api/open-orders.md
+                    - GET /open-tpsl-orders: reference/api/open-tpsl-orders.md
+                - Opérations de trading:
+                    - POST /place-order: reference/api/place-order.md
+                    - POST /cancel-order: reference/api/cancel-order.md
+                    - POST /cancel-open-orders: reference/api/cancel-open-orders.md
+                    - POST /close-all: reference/api/close-all.md
+                    - POST /set-leverage: reference/api/set-leverage.md
+                    - POST /set-margin-mode: reference/api/set-margin-mode.md
+                    - POST /set-tpsl: reference/api/set-tpsl.md
+                    - POST /cancel-tpsl: reference/api/cancel-tpsl.md
+                - Comptes et paramètres:
+                    - /accounts: reference/api/accounts.md
+                    - "/accounts/:id": reference/api/account-by-id.md
+                    - /accounts/test: reference/api/account-test.md
+                    - "/accounts/:id/test": reference/api/account-by-id-test.md
+                    - /settings/ai: reference/api/settings-ai.md
+                    - /settings/bots: reference/api/settings-bots.md
+                - Marchés et IA:
+                    - GET /market/symbols: reference/api/market-symbols.md
+                    - GET /market/ticker: reference/api/market-ticker.md
+                    - GET /market/tickers: reference/api/market-tickers.md
+                    - GET /market/klines: reference/api/market-klines.md
+                    - WS /ws/klines: reference/api/ws-klines.md
+                    - POST /ai/proxy: reference/api/ai-proxy.md
+        - locale: it
+          name: Italiano
+          link: /it/
+          site_name: Guida utente TradeArk
+          site_description: Guida utente TradeArk
+          theme:
+            language: it
+          nav:
+            - Home: index.md
+            - Primi passi:
+                - Installazione: getting-started/installation.md
+                - Primo avvio: getting-started/first-run.md
+                - Interfaccia: guides/ui-tour.md
+                - Aggiungere conti: guides/add-account.md
+            - Guida all’interfaccia:
+                - Collegare le chiavi API:
+                    - Panoramica: guides/connect-exchange-keys/index.md
+                    - OKX: guides/connect-exchange-keys/okx.md
+                    - Binance: guides/connect-exchange-keys/binance.md
+                    - Bitget: guides/connect-exchange-keys/bitget.md
+                    - Gate.io: guides/connect-exchange-keys/gate.md
+                    - Bybit: guides/connect-exchange-keys/bybit.md
+                    - Aggiungere le chiavi: guides/connect-exchange-keys/tradeark.md
+                - Barra di stato: guides/top-bar.md
+                - Mercati e simboli: guides/market-sidebar.md
+                - Grafico e intervalli: guides/chart-workspace.md
+                - Analisi IA: guides/ai-chart-analysis.md
+                - Ordine rapido IA: guides/ai-quick-order.md
+                - Avviare il trading automatico: guides/auto-trade-launcher.md
+                - Posizioni: guides/positions-tab.md
+                - Ordini aperti: guides/open-orders-tab.md
+                - Cronologia ordini: guides/order-history-tab.md
+                - Cronologia posizioni: guides/position-history-tab.md
+                - Trading automatico: guides/auto-trade-tab.md
+                - Attività: guides/assets-tab.md
+                - Pannello ordini: guides/order-panel.md
+                - Gestione conti: guides/account-center.md
+                - Modelli IA: guides/ai-model-center.md
+            - Flussi di lavoro:
+                - Trading manuale: guides/manual-trading.md
+                - IA e automazione: guides/ai-automation.md
+                - Firewall IA: guides/ai-firewall.md
+                - Aggiornamenti e manutenzione: guides/update-maintenance.md
+            - FAQ: reference/faq.md
+            - Riferimento API:
+                - Panoramica: reference/api.md
+                - Stato del servizio:
+                    - GET /health: reference/api/health.md
+                - Lettura privata:
+                    - GET /positions: reference/api/positions.md
+                    - GET /balances: reference/api/balances.md
+                    - GET /orders-history: reference/api/orders-history.md
+                    - GET /positions-history: reference/api/positions-history.md
+                    - GET /open-orders: reference/api/open-orders.md
+                    - GET /open-tpsl-orders: reference/api/open-tpsl-orders.md
+                - Operazioni di trading:
+                    - POST /place-order: reference/api/place-order.md
+                    - POST /cancel-order: reference/api/cancel-order.md
+                    - POST /cancel-open-orders: reference/api/cancel-open-orders.md
+                    - POST /close-all: reference/api/close-all.md
+                    - POST /set-leverage: reference/api/set-leverage.md
+                    - POST /set-margin-mode: reference/api/set-margin-mode.md
+                    - POST /set-tpsl: reference/api/set-tpsl.md
+                    - POST /cancel-tpsl: reference/api/cancel-tpsl.md
+                - Conti e impostazioni:
+                    - /accounts: reference/api/accounts.md
+                    - "/accounts/:id": reference/api/account-by-id.md
+                    - /accounts/test: reference/api/account-test.md
+                    - "/accounts/:id/test": reference/api/account-by-id-test.md
+                    - /settings/ai: reference/api/settings-ai.md
+                    - /settings/bots: reference/api/settings-bots.md
+                - Mercati e IA:
+                    - GET /market/symbols: reference/api/market-symbols.md
+                    - GET /market/ticker: reference/api/market-ticker.md
+                    - GET /market/tickers: reference/api/market-tickers.md
+                    - GET /market/klines: reference/api/market-klines.md
+                    - WS /ws/klines: reference/api/ws-klines.md
+                    - POST /ai/proxy: reference/api/ai-proxy.md
+        - locale: ja
+          name: 日本語
+          link: /ja/
+          site_name: TradeArk ユーザーガイド
+          site_description: TradeArk ユーザーガイド
+          theme:
+            language: ja
+          nav:
+            - ホーム: index.md
+            - はじめに:
+                - インストール: getting-started/installation.md
+                - 初回起動: getting-started/first-run.md
+                - 画面の概要: guides/ui-tour.md
+                - 口座の追加: guides/add-account.md
+            - 画面ガイド:
+                - 取引所 API キーの接続:
+                    - 概要: guides/connect-exchange-keys/index.md
+                    - OKX: guides/connect-exchange-keys/okx.md
+                    - Binance: guides/connect-exchange-keys/binance.md
+                    - Bitget: guides/connect-exchange-keys/bitget.md
+                    - Gate.io: guides/connect-exchange-keys/gate.md
+                    - Bybit: guides/connect-exchange-keys/bybit.md
+                    - キーの追加: guides/connect-exchange-keys/tradeark.md
+                - ステータスバー: guides/top-bar.md
+                - 市場と銘柄: guides/market-sidebar.md
+                - チャートと時間足: guides/chart-workspace.md
+                - AI 分析: guides/ai-chart-analysis.md
+                - AI クイック注文: guides/ai-quick-order.md
+                - 自動取引の開始: guides/auto-trade-launcher.md
+                - 建玉: guides/positions-tab.md
+                - 未約定注文: guides/open-orders-tab.md
+                - 注文履歴: guides/order-history-tab.md
+                - 建玉履歴: guides/position-history-tab.md
+                - 自動取引: guides/auto-trade-tab.md
+                - 資産: guides/assets-tab.md
+                - 注文パネル: guides/order-panel.md
+                - 口座管理: guides/account-center.md
+                - AI モデル管理: guides/ai-model-center.md
+            - 操作手順:
+                - 手動取引: guides/manual-trading.md
+                - AI と自動化: guides/ai-automation.md
+                - AI ファイアウォール: guides/ai-firewall.md
+                - 更新と保守: guides/update-maintenance.md
+            - FAQ: reference/faq.md
+            - API リファレンス:
+                - 概要: reference/api.md
+                - 稼働状態:
+                    - GET /health: reference/api/health.md
+                - 非公開の照会:
+                    - GET /positions: reference/api/positions.md
+                    - GET /balances: reference/api/balances.md
+                    - GET /orders-history: reference/api/orders-history.md
+                    - GET /positions-history: reference/api/positions-history.md
+                    - GET /open-orders: reference/api/open-orders.md
+                    - GET /open-tpsl-orders: reference/api/open-tpsl-orders.md
+                - 取引操作:
+                    - POST /place-order: reference/api/place-order.md
+                    - POST /cancel-order: reference/api/cancel-order.md
+                    - POST /cancel-open-orders: reference/api/cancel-open-orders.md
+                    - POST /close-all: reference/api/close-all.md
+                    - POST /set-leverage: reference/api/set-leverage.md
+                    - POST /set-margin-mode: reference/api/set-margin-mode.md
+                    - POST /set-tpsl: reference/api/set-tpsl.md
+                    - POST /cancel-tpsl: reference/api/cancel-tpsl.md
+                - 口座とローカル設定:
+                    - /accounts: reference/api/accounts.md
+                    - "/accounts/:id": reference/api/account-by-id.md
+                    - /accounts/test: reference/api/account-test.md
+                    - "/accounts/:id/test": reference/api/account-by-id-test.md
+                    - /settings/ai: reference/api/settings-ai.md
+                    - /settings/bots: reference/api/settings-bots.md
+                - 市場データと AI:
+                    - GET /market/symbols: reference/api/market-symbols.md
+                    - GET /market/ticker: reference/api/market-ticker.md
+                    - GET /market/tickers: reference/api/market-tickers.md
+                    - GET /market/klines: reference/api/market-klines.md
+                    - WS /ws/klines: reference/api/ws-klines.md
+                    - POST /ai/proxy: reference/api/ai-proxy.md
+        - locale: es
+          name: Español
+          link: /es/
+          site_name: Guía de usuario de TradeArk
+          site_description: Guía de usuario de TradeArk
+          theme:
+            language: es
+          nav:
+            - Inicio: index.md
+            - Primeros pasos:
+                - Instalación: getting-started/installation.md
+                - Primer inicio: getting-started/first-run.md
+                - Interfaz: guides/ui-tour.md
+                - Añadir cuentas: guides/add-account.md
+            - Guía de la interfaz:
+                - Conectar claves API:
+                    - Resumen: guides/connect-exchange-keys/index.md
+                    - OKX: guides/connect-exchange-keys/okx.md
+                    - Binance: guides/connect-exchange-keys/binance.md
+                    - Bitget: guides/connect-exchange-keys/bitget.md
+                    - Gate.io: guides/connect-exchange-keys/gate.md
+                    - Bybit: guides/connect-exchange-keys/bybit.md
+                    - Añadir claves: guides/connect-exchange-keys/tradeark.md
+                - Barra de estado: guides/top-bar.md
+                - Mercados y símbolos: guides/market-sidebar.md
+                - Gráfico e intervalos: guides/chart-workspace.md
+                - Análisis de IA: guides/ai-chart-analysis.md
+                - Orden rápida con IA: guides/ai-quick-order.md
+                - Iniciar trading automático: guides/auto-trade-launcher.md
+                - Posiciones: guides/positions-tab.md
+                - Órdenes abiertas: guides/open-orders-tab.md
+                - Historial de órdenes: guides/order-history-tab.md
+                - Historial de posiciones: guides/position-history-tab.md
+                - Trading automático: guides/auto-trade-tab.md
+                - Activos: guides/assets-tab.md
+                - Panel de órdenes: guides/order-panel.md
+                - Gestión de cuentas: guides/account-center.md
+                - Modelos de IA: guides/ai-model-center.md
+            - Flujos de trabajo:
+                - Trading manual: guides/manual-trading.md
+                - IA y automatización: guides/ai-automation.md
+                - Cortafuegos de IA: guides/ai-firewall.md
+                - Actualizaciones y mantenimiento: guides/update-maintenance.md
+            - FAQ: reference/faq.md
+            - Referencia de API:
+                - Resumen: reference/api.md
+                - Estado del servicio:
+                    - GET /health: reference/api/health.md
+                - Consultas privadas:
+                    - GET /positions: reference/api/positions.md
+                    - GET /balances: reference/api/balances.md
+                    - GET /orders-history: reference/api/orders-history.md
+                    - GET /positions-history: reference/api/positions-history.md
+                    - GET /open-orders: reference/api/open-orders.md
+                    - GET /open-tpsl-orders: reference/api/open-tpsl-orders.md
+                - Operaciones de trading:
+                    - POST /place-order: reference/api/place-order.md
+                    - POST /cancel-order: reference/api/cancel-order.md
+                    - POST /cancel-open-orders: reference/api/cancel-open-orders.md
+                    - POST /close-all: reference/api/close-all.md
+                    - POST /set-leverage: reference/api/set-leverage.md
+                    - POST /set-margin-mode: reference/api/set-margin-mode.md
+                    - POST /set-tpsl: reference/api/set-tpsl.md
+                    - POST /cancel-tpsl: reference/api/cancel-tpsl.md
+                - Cuentas y ajustes:
+                    - /accounts: reference/api/accounts.md
+                    - "/accounts/:id": reference/api/account-by-id.md
+                    - /accounts/test: reference/api/account-test.md
+                    - "/accounts/:id/test": reference/api/account-by-id-test.md
+                    - /settings/ai: reference/api/settings-ai.md
+                    - /settings/bots: reference/api/settings-bots.md
+                - Mercados e IA:
+                    - GET /market/symbols: reference/api/market-symbols.md
+                    - GET /market/ticker: reference/api/market-ticker.md
+                    - GET /market/tickers: reference/api/market-tickers.md
+                    - GET /market/klines: reference/api/market-klines.md
+                    - WS /ws/klines: reference/api/ws-klines.md
+                    - POST /ai/proxy: reference/api/ai-proxy.md
+        - locale: pt
+          name: Português
+          link: /pt/
+          site_name: Guia do usuário do TradeArk
+          site_description: Guia do usuário do TradeArk
+          theme:
+            language: pt
+          nav:
+            - Início: index.md
+            - Primeiros passos:
+                - Instalação: getting-started/installation.md
+                - Primeiro acesso: getting-started/first-run.md
+                - Interface: guides/ui-tour.md
+                - Adicionar contas: guides/add-account.md
+            - Guia da interface:
+                - Conectar chaves API:
+                    - Visão geral: guides/connect-exchange-keys/index.md
+                    - OKX: guides/connect-exchange-keys/okx.md
+                    - Binance: guides/connect-exchange-keys/binance.md
+                    - Bitget: guides/connect-exchange-keys/bitget.md
+                    - Gate.io: guides/connect-exchange-keys/gate.md
+                    - Bybit: guides/connect-exchange-keys/bybit.md
+                    - Adicionar chaves: guides/connect-exchange-keys/tradeark.md
+                - Barra de estado: guides/top-bar.md
+                - Mercados e símbolos: guides/market-sidebar.md
+                - Gráfico e intervalos: guides/chart-workspace.md
+                - Análise de IA: guides/ai-chart-analysis.md
+                - Ordem rápida com IA: guides/ai-quick-order.md
+                - Iniciar negociação automática: guides/auto-trade-launcher.md
+                - Posições: guides/positions-tab.md
+                - Ordens abertas: guides/open-orders-tab.md
+                - Histórico de ordens: guides/order-history-tab.md
+                - Histórico de posições: guides/position-history-tab.md
+                - Negociação automática: guides/auto-trade-tab.md
+                - Ativos: guides/assets-tab.md
+                - Painel de ordens: guides/order-panel.md
+                - Gestão de contas: guides/account-center.md
+                - Modelos de IA: guides/ai-model-center.md
+            - Fluxos de trabalho:
+                - Negociação manual: guides/manual-trading.md
+                - IA e automação: guides/ai-automation.md
+                - Firewall de IA: guides/ai-firewall.md
+                - Atualizações e manutenção: guides/update-maintenance.md
+            - FAQ: reference/faq.md
+            - Referência da API:
+                - Visão geral: reference/api.md
+                - Estado do serviço:
+                    - GET /health: reference/api/health.md
+                - Consultas privadas:
+                    - GET /positions: reference/api/positions.md
+                    - GET /balances: reference/api/balances.md
+                    - GET /orders-history: reference/api/orders-history.md
+                    - GET /positions-history: reference/api/positions-history.md
+                    - GET /open-orders: reference/api/open-orders.md
+                    - GET /open-tpsl-orders: reference/api/open-tpsl-orders.md
+                - Operações de negociação:
+                    - POST /place-order: reference/api/place-order.md
+                    - POST /cancel-order: reference/api/cancel-order.md
+                    - POST /cancel-open-orders: reference/api/cancel-open-orders.md
+                    - POST /close-all: reference/api/close-all.md
+                    - POST /set-leverage: reference/api/set-leverage.md
+                    - POST /set-margin-mode: reference/api/set-margin-mode.md
+                    - POST /set-tpsl: reference/api/set-tpsl.md
+                    - POST /cancel-tpsl: reference/api/cancel-tpsl.md
+                - Contas e configurações:
+                    - /accounts: reference/api/accounts.md
+                    - "/accounts/:id": reference/api/account-by-id.md
+                    - /accounts/test: reference/api/account-test.md
+                    - "/accounts/:id/test": reference/api/account-by-id-test.md
+                    - /settings/ai: reference/api/settings-ai.md
+                    - /settings/bots: reference/api/settings-bots.md
+                - Mercados e IA:
+                    - GET /market/symbols: reference/api/market-symbols.md
+                    - GET /market/ticker: reference/api/market-ticker.md
+                    - GET /market/tickers: reference/api/market-tickers.md
+                    - GET /market/klines: reference/api/market-klines.md
+                    - WS /ws/klines: reference/api/ws-klines.md
+                    - POST /ai/proxy: reference/api/ai-proxy.md
+        - locale: zh
+          name: 简体中文
+          build: true
+          link: /zh/
+          theme:
+            language: zh
+        - locale: zh-TW
+          name: 繁體中文
+          link: /zh-TW/
+          site_name: TradeArk 使用手冊
+          site_description: TradeArk 本機交易工作臺使用手冊
+          theme:
+            language: zh-TW
+          nav:
+            - 首頁: index.md
+            - 開始使用:
+                - 安裝部署: getting-started/installation.md
+                - 首次啟動: getting-started/first-run.md
+                - 界面總覽: guides/ui-tour.md
+                - 新增帳戶: guides/add-account.md
+            - 界面詳解:
+                - 連接交易所金鑰:
+                    - 教程總覽: guides/connect-exchange-keys/index.md
+                    - OKX: guides/connect-exchange-keys/okx.md
+                    - Binance: guides/connect-exchange-keys/binance.md
+                    - Bitget: guides/connect-exchange-keys/bitget.md
+                    - Gate.io: guides/connect-exchange-keys/gate.md
+                    - Bybit: guides/connect-exchange-keys/bybit.md
+                    - 接入 TradeArk: guides/connect-exchange-keys/tradeark.md
+                - 頂部狀態欄: guides/top-bar.md
+                - 行情與交易對: guides/market-sidebar.md
+                - 圖表與周期工具: guides/chart-workspace.md
+                - 右下角 AI 分析: guides/ai-chart-analysis.md
+                - AI 快捷下單窗口: guides/ai-quick-order.md
+                - 一鍵自動做單: guides/auto-trade-launcher.md
+                - 持倉頁: guides/positions-tab.md
+                - 掛單頁: guides/open-orders-tab.md
+                - 歷史委托頁: guides/order-history-tab.md
+                - 歷史持倉頁: guides/position-history-tab.md
+                - 自動做單頁: guides/auto-trade-tab.md
+                - 資產頁: guides/assets-tab.md
+                - 右側下單面板: guides/order-panel.md
+                - 帳戶管理窗口: guides/account-center.md
+                - AI 模型窗口: guides/ai-model-center.md
+            - 操作流程:
+                - 手動交易: guides/manual-trading.md
+                - AI 與自動化: guides/ai-automation.md
+                - AI 防火墻: guides/ai-firewall.md
+                - 更新與維護: guides/update-maintenance.md
+            - 常見問題: reference/faq.md
+            - API 介面參考:
+                - 總覽: reference/api.md
+                - 服務與健康:
+                    - GET /health: reference/api/health.md
+                - 私有讀介面:
+                    - GET /positions: reference/api/positions.md
+                    - GET /balances: reference/api/balances.md
+                    - GET /orders-history: reference/api/orders-history.md
+                    - GET /positions-history: reference/api/positions-history.md
+                    - GET /open-orders: reference/api/open-orders.md
+                    - GET /open-tpsl-orders: reference/api/open-tpsl-orders.md
+                - 交易寫介面:
+                    - POST /place-order: reference/api/place-order.md
+                    - POST /cancel-order: reference/api/cancel-order.md
+                    - POST /cancel-open-orders: reference/api/cancel-open-orders.md
+                    - POST /close-all: reference/api/close-all.md
+                    - POST /set-leverage: reference/api/set-leverage.md
+                    - POST /set-margin-mode: reference/api/set-margin-mode.md
+                    - POST /set-tpsl: reference/api/set-tpsl.md
+                    - POST /cancel-tpsl: reference/api/cancel-tpsl.md
+                - 帳戶與本地設定:
+                    - /accounts: reference/api/accounts.md
+                    - "/accounts/:id": reference/api/account-by-id.md
+                    - /accounts/test: reference/api/account-test.md
+                    - "/accounts/:id/test": reference/api/account-by-id-test.md
+                    - /settings/ai: reference/api/settings-ai.md
+                    - /settings/bots: reference/api/settings-bots.md
+                - 市場資料與 AI:
                     - GET /market/symbols: reference/api/market-symbols.md
                     - GET /market/ticker: reference/api/market-ticker.md
                     - GET /market/tickers: reference/api/market-tickers.md

@@ -1,5 +1,25 @@
 (() => {
-  const zh = document.documentElement.lang.startsWith('zh');
+  const links = [...document.querySelectorAll('.md-select__link[hreflang]')];
+  const current = document.documentElement.lang;
+  if (location.pathname.endsWith('/zh/guides/exchange-okx/')) {
+    for (const link of links) {
+      if (link.hreflang === 'zh') continue;
+      const prefix = link.hreflang === 'en' ? '' : '/' + link.hreflang;
+      link.href = prefix + '/guides/connect-exchange-keys/okx/';
+    }
+  }
+  const labels = {
+    en: ['Method or path', 'Filter endpoints', 'endpoints'],
+    de: ['Methode oder Pfad', 'Endpunkte filtern', 'Endpunkte'],
+    fr: ['Méthode ou chemin', 'Filtrer les points de terminaison', 'résultats'],
+    it: ['Metodo o percorso', 'Filtra endpoint', 'endpoint'],
+    ja: ['メソッドまたはパス', 'エンドポイントを絞り込む', '件'],
+    es: ['Método o ruta', 'Filtrar endpoints', 'resultados'],
+    pt: ['Método ou caminho', 'Filtrar endpoints', 'resultados'],
+    zh: ['输入方法或路径', '筛选接口', '个接口'],
+    'zh-TW': ['輸入方法或路徑', '篩選介面', '個介面']
+  };
+  const [placeholder, filterLabel, unit] = labels[current] || labels.en;
   const directory = document.querySelector('.api-directory');
   const legacyPage = new Map([['#api-reference', 'reference/api'], ['#ai-risk-control', 'guides/ai-firewall']]).get(location.hash);
   if (legacyPage) {
@@ -28,8 +48,8 @@
   toolbar.className = 'endpoint-search';
   const input = document.createElement('input');
   input.type = 'search';
-  input.placeholder = zh ? '输入方法或路径，如 GET /health' : 'Method or path, e.g. GET /health';
-  input.setAttribute('aria-label', zh ? '筛选接口' : 'Filter endpoints');
+  input.placeholder = placeholder + ' · GET /health';
+  input.setAttribute('aria-label', filterLabel);
   const count = document.createElement('output');
   count.setAttribute('aria-live','polite');
   toolbar.append(input, count);
@@ -47,7 +67,7 @@
       title.hidden = list.hidden = visible === 0;
       total += visible;
     }
-    count.textContent = zh ? total + ' 个接口' : total + (total === 1 ? ' endpoint' : ' endpoints');
+    count.textContent = total + ' ' + (current === 'en' && total === 1 ? 'endpoint' : unit);
   }
   input.addEventListener('input', filter);
   window.addEventListener('hashchange', () => {
